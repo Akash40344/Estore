@@ -16,6 +16,8 @@ if (!isset($_SESSION['user'])) {
 }
 ?>
 
+<?php echo"Hello"; ?>
+
 <!DOCTYPE html>
 <html>
 <head>
