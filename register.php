@@ -37,11 +37,6 @@
         </div><br>
 
         <div>
-            <label for="confirm_password">Confirm Password</label><br>
-            <input type="password" name="confirm_password" id="confirm_password" required>
-        </div><br>
-
-        <div>
             <button type="submit" name="register">Register</button>
         </div>
 
