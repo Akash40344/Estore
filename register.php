@@ -7,7 +7,7 @@
 
         <div>
             <label for="name">Full Name</label><br>
-            <input type="text" name="name" id="name" required>
+            <input type="text" name="full_name" id="name" required>
         </div><br>
 
         <?php
@@ -15,11 +15,6 @@
             echo '<span id="error">Please enter your full name</span><br><br>';
         }
         ?>
-
-        <div>
-            <label for="username">Username</label><br>
-            <input type="text" name="username" id="username" required>
-        </div><br>
 
         <div>
             <label for="phone">Phone</label><br>
